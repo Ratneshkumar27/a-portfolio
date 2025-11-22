@@ -1,2 +1,2 @@
 # a-portfolio
-My personal portfolio website created using HTML
+ portfolio website created using HTML
